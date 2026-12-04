@@ -1,4 +1,4 @@
-FROM alpine:3.23
+FROM alpine:3.25
 WORKDIR /priviblur
 
 RUN apk add --no-cache git python3 py3-pip py3-setuptools tini && \
